@@ -121,6 +121,7 @@ A curated list of AI and crypto tools, maintained by HoardAds. Full directory an
 - [Creatify](https://creatify.ai) - Creatify is an AI video ad generator that turns product URLs into videos with AI scripts, avatars, and voices for marketers and ecommerce teams.
 - [Arcads](https://arcads.ai) - Arcads is an AI platform that creates video ads with AI actors from scripts and product images for marketing and ecommerce teams.
 - [Veo](https://deepmind.google/models/veo/) - Veo is Google DeepMind's text-to-video model for creators that turns text prompts and images into videos with synchronized audio.
+- [MFAI (Music Film AI)](https://mfai.fun) - An AI music, film and video creation platform with free online radio and browser games.
 
 ## AI Writing Tools
 
